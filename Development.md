@@ -67,3 +67,39 @@ macos/Runner/Assets.xcassets/AppIcon.appiconset
 *note: only snap support*
 
 add to
+
+## Deep Linking
+
+**IMPORTANT: This is currently only available on Android and iOS**
+
+Other applications can link to DaKanji via deep linking.
+The base link is defined as `dakanji://dakanji`.
+Adding a dictionary to the link will result in predictions opening in this dictionary.
+Example:
+
+> Setting the link to dakanji://dakanji/jisho will open DaKanji.
+All look ups made, will than use [jisho.org](http://jisho.org/).
+> 
+
+For web dictionaries which are currently not supported, you can use the `dakanji://dakanji/URL/YOUR_URL_HERE` link.
+Just replace `YOUR_URL_HERE` with the search url of your dictionary and put `%X%` as a placeholder for the character to search.
+Example:
+
+> If you want to link to [japandict.com](http://japandict.com/) with the search url: [https://www.japandict.com/%X%](https://www.japandict.com/%25X%25)
+Setting the link to dakanji://dakanji/URL/[https://www/japandict.com/%X%](https://www/japandict.com/%25X%25) is all one needs to do.
+> 
+
+A table with all supported deep links can be found [here](https://htmlpreview.github.io/?https://github.com/CaptainDario/DaKanji-Mobile/blob/main/docs/deeplink_examples.html).
+You can try them out directly in your browser.
+
+### Android
+
+Currently supported links are:
+
+- `dakanji://dakanji/jisho` (web)
+- `dakanji://dakanji/wadoku` (web)
+- `dakanji://dakanji/weblio` (web)
+- `dakanji://dakanji/URL/YOUR_URL_HERE`
+- `dakanji://dakanji/akebi` (app)
+- `dakanji://dakanji/takoboto` (app)
+- `dakanji://dakanji/aedict` (app)
