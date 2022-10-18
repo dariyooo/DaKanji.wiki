@@ -6,7 +6,7 @@ To manage localizations a [google sheets document](https://docs.google.com/sprea
 When first opening the sheet you will see an overview sheet. This sheet indicates in which other sheets which language needs to be worked on. An explanation is also provided there. While translating please use the English version as a reference.
 
 ## Adding a new language
-If your desired language is not set up, add a column with its language code ([[list of language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), please use 639-1). Then fill all the cells you want (thank you so much!). Finally drop me a message on GitHub, discord, or via e-mail, and then your contribution will be included in the next release of DaKanji.
+If your desired language is not set up, add a column with its language code ([list of language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), please use 639-1). Then fill all the cells you want (thank you so much!). Finally drop me a message on GitHub, discord, or via e-mail, and then your contribution will be included in the next release of DaKanji.
 
 While adding a translation a few things regarding the syntax are important to know.
 
