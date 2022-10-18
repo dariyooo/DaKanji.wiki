@@ -40,3 +40,30 @@ use system theme | ✅ | ✅ | ❌ | ❌ | 🛑
 </body>
 </html>
 *Legend:* **✅** - done | **🛑** - waiting for plugin / flutter | **❌** - not started
+
+## Updating icons
+
+**iOS / Android**
+
+For updating the icons the [flutter_launcher_icons package](https://pub.dev/packages/flutter_launcher_icons/versions/0.8.1) was used.
+To update all icons, replace `media/icon.png` and run:
+
+```bash
+flutter pub run flutter_launcher_icons:main
+```
+
+**Windows**
+
+windows/runner/resources/app_icon.ico
+
+png → ico: [https://convertico.com/](https://convertico.com/)
+
+**MacOS**
+
+macos/Runner/Assets.xcassets/AppIcon.appiconset
+
+**Linux**
+
+*note: only snap support*
+
+add to
