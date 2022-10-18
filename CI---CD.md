@@ -1,4 +1,5 @@
-# Generate GitHub token (to access DaKanji-ML releases)
+# Generate GitHub token
+This is necessary to access DaKanji-ML releases and download the ML models
 
 - note: **DaKanji CI/CD - Access private repos to clone releases**
 - Set scope to “repo” (include all rights)
