@@ -15,7 +15,7 @@ Than all necessary packages need to be installed:
 flutter pub get
 ```
 
-# Development
+# Features
 
 ## Platform dependent features
 
