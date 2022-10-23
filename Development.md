@@ -3,17 +3,24 @@
 This app was developed using dart, the flutter framework and Tensorflow (lite). 
 Flutter needs to be installed. For this please follow the [guide on the official website.](https://flutter.dev/docs/get-started/install)
 
+**Note: There are some utility scripts that require a python installation.**
+
 Now the repository of DaKanji needs to be cloned:
 
 ```bash
 git clone https://github.com/CaptainDario/DaKanji-Application
 ```
 
-Than all necessary packages need to be installed:
+Then all necessary packages need to be installed:
 
 ```bash
 flutter pub get
 ```
+
+Now some additional files are necessary:
+1. Copy the dictionary files from the release section of [ADD LINK HERE]() `assets/dict`
+2. Copy the kagome binaries from the release section of [ADD LINK HERE]() to `blobs`
+3. Copy the TF Lite binaries from the release section of [ADD LINK HERE]() to `blobs`
 
 # Features
 
