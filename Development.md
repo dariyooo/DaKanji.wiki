@@ -18,35 +18,9 @@ flutter pub get
 ```
 
 Now some additional files are necessary:
-1. Copy the dictionary files from the release section of [ADD LINK HERE]() `assets/dict`
-2. Copy the kagome binaries from the release section of [ADD LINK HERE]() to `blobs`
-3. Copy the TF Lite binaries from the release section of [ADD LINK HERE]() to `blobs`
-
-# Features
-
-## Platform dependent features
-
-This is a (hopefully) complete table of features which need platform 
-dependent implementations and if they are currently implemented.
-<html>
-<body>
-<!--StartFragment-->
-
-  |   |   |   |   |  
--- | -- | -- | -- | -- | --
-rate app in store | ✅ | ✅ | ❌ | ❌ | ❌
-deep linking | ✅ | ✅ | ❌ | ❌ | ❌
-app dictionaries | ✅ | ✅ | ❌ | ❌ | ❌
-OS browser for dict | ✅ | ✅ | ✅ | ✅ | ✅
-WebView | ✅ | ✅ | 🛑 | 🛑 | 🛑
-Single Kanji CNN | ✅ | ✅ | ✅ | ✅ | ✅
-use system theme | ✅ | ✅ | ❌ | ❌ | 🛑
-
-
-<!--EndFragment-->
-</body>
-</html>
-*Legend:* **✅** - done | **🛑** - waiting for plugin / flutter | **❌** - not started
+1. Copy the dictionary files from the release section of [DaKanji dictionary](https://github.com/CaptainDario/DaKanji-Dictionary) `assets/dict`
+2. Copy the kagome binaries from [the release section of [kagome dart](https://github.com/CaptainDario/kagome_dart) to `blobs`
+3. Copy the TF Lite binaries from the release section of [TFLite binaries](https://github.com/CaptainDario/TFlite-Binaries) to `blobs`
 
 ## Updating icons
 
