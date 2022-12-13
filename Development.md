@@ -24,7 +24,7 @@ Now some additional files are necessary:
 
 Note: the tf lite models are not included in the repo and are not available, all ml features are replaced with mock models.
 
-## Updating icons
+# Updating icons
 
 **iOS / Android**
 
@@ -51,7 +51,7 @@ macos/Runner/Assets.xcassets/AppIcon.appiconset
 
 add to
 
-## Deep Linking
+# Deep Linking
 
 **IMPORTANT: This is currently only available on Android and iOS**
 
