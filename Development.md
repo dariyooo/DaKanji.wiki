@@ -22,6 +22,8 @@ Now some additional files are necessary:
 2. Copy the kagome binaries from [the release section of [kagome dart](https://github.com/CaptainDario/kagome_dart) to `blobs`
 3. Copy the TF Lite binaries from the release section of [TFLite binaries](https://github.com/CaptainDario/TFlite-Binaries) to `blobs`
 
+Note: the tf lite models are not included in the repo and are not available, all ml features are replaced with mock models.
+
 ## Updating icons
 
 **iOS / Android**
