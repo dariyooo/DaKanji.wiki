@@ -1,7 +1,5 @@
 ## Windows
 
-***note: because tf lite flutter is being used, the windows.dll in the `blobs` directory needs to be copied to the release folder of the .exe***
-
 To build a `.exe`
 
 ```bash
@@ -24,7 +22,7 @@ Build can be found at: `DaKanji-Application\build\windows\runner\`
 
 ## Android
 
-To build the app as app bundle just invoke
+To build the app as an app bundle just invoke
 
 ```bash
 flutter build appbundle
@@ -36,7 +34,7 @@ To obfuscate, save the symbol files and build the app.
 flutter build appbundle --obfuscate --split-debug-info=obfuscate_debug_info
 ```
 
-To build an fat apk:
+To build a fat apk:
 
 ```bash
 flutter build apk --obfuscate --split-debug-info=obfuscate_debug_info
@@ -45,7 +43,7 @@ flutter build apk --obfuscate --split-debug-info=obfuscate_debug_info
 and platform dependent, smaller apk's:
 
 ```bash
-
+flutter build apk --obfuscate --split-debug-info=obfuscate_debug_info --split-per-abi
 ```
 
 Build can be found at: `DaKanji-Application\build\app\outputs`
