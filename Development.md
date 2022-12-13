@@ -37,19 +37,21 @@ flutter pub run flutter_launcher_icons:main
 
 **Windows**
 
-windows/runner/resources/app_icon.ico
+`windows/runner/resources/app_icon.ico`
 
 png → ico: [https://convertico.com/](https://convertico.com/)
 
 **MacOS**
 
-macos/Runner/Assets.xcassets/AppIcon.appiconset
+`macos/Runner/Assets.xcassets/AppIcon.appiconset`
 
 **Linux**
 
 *note: only snap support*
 
-add to
+uses the default image from the assets
+
+`assets/images/dakanji/icon.png`
 
 # Deep Linking
 
