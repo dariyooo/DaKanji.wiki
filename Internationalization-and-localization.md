@@ -12,6 +12,7 @@ While adding / updating a translation a few things regarding the syntax are impo
 | @:link | Link to a different i18n translation element. |
 | \[text which users sees\](url) | A link where the part in [] is the text the users sees. <br/> And () is the URL which the user will be redirected when clicking on it. |
 | {WORDS_IN_CAPS_WITH_UNDERSCORE} | Those are variables which will be replaced by a value at runtime. <br/> They should not be changed while translating. |
+| \<b>"This is normal text and should be translated"\<b/> | Some parts of DaKanji (for example the Manual) use a subset of HTML syntax using the [simple_html_css]()-package. Those  HTML tags should not be modified but maybe their content. For example the content of a bold tag should be translated but not the tag itself. |
 
 ## Adding a new language
 If your desired language is not set up, add a column with its language code ([list of language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), please use 639-1). Then fill all the cells you want (thank you so much!). Finally drop me a message on GitHub, discord, or via e-mail, and then your contribution will be included in the next release of DaKanji.
