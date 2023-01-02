@@ -10,7 +10,7 @@ While adding / updating a translation a few things regarding the syntax are impo
 | syntax | Meaning |
 |---|------------------------------------------------|
 | @:link | Link to a different i18n translation element. |
-| [text which users sees](url) | A link where the part in [] is the text the users sees. <br/> And () is the URL which the user will be redirected when clicking on it. |
+| \[text which users sees\](url) | A link where the part in [] is the text the users sees. <br/> And () is the URL which the user will be redirected when clicking on it. |
 | {WORDS_IN_CAPS_WITH_UNDERSCORE} | Those are variables which will be replaced by a value at runtime. <br/> They should not be changed while translating. |
 
 ## Adding a new language
