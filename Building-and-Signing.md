@@ -76,5 +76,6 @@ snapcraft clean --use-lxd
 
 Un-/Install snap for testing
 ```bash
-snapcraft install --devmode
+sudo snap install dakanji_xxx.snap --devmode
+sudo snap remove dakanji
 ```
