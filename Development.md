@@ -76,15 +76,3 @@ Setting the link to dakanji://dakanji/URL/[https://www/japandict.com/%X%](https:
 
 A table with all supported deep links can be found [here](https://htmlpreview.github.io/?https://github.com/CaptainDario/DaKanji-Mobile/blob/main/docs/deeplink_examples.html).
 You can try them out directly in your browser.
-
-### Android
-
-Currently supported links are:
-
-- `dakanji://dakanji/jisho` (web)
-- `dakanji://dakanji/wadoku` (web)
-- `dakanji://dakanji/weblio` (web)
-- `dakanji://dakanji/URL/YOUR_URL_HERE`
-- `dakanji://dakanji/akebi` (app)
-- `dakanji://dakanji/takoboto` (app)
-- `dakanji://dakanji/aedict` (app)
