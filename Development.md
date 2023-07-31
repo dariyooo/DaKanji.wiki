@@ -68,3 +68,39 @@ The base link is defined as `dakanji://dakanji`.
 
 A table with all supported deep links can be found [here](https://htmlpreview.github.io/?https://github.com/CaptainDario/DaKanji-Mobile/blob/main/docs/deeplink_examples.html).
 You can try them out directly in your browser.
+
+# Adding a tutorial
+
+When adding a tutorial to `NewScreen` do the following
+
+1. create new file `lib/data/show_cases/NewScreen.dart` and add a class that extends `Tutorial` following the approach of the other tutorials in that folder
+  1. Add the tutorial texts to the google sheet like the other tutorials
+2. `lib/data/tutorials.dart` integrate the new tutorial in `Tutorials`
+3. Add the tutorial to `lib/domain/user_data/user_data.dart` so that the progress gets tracked
+  1. Update the generated code with `flutter pub run build_runner build --delete-conflicting-outputs`
+4. Add to the `NewScreen` widget a variable `includeTutorial`
+5. Add a `postFrameCallback` to the screen to trigger the tutorial
+``` dart// after first frame
+...
+@override
+void initState() {
+
+  super.initState();
+
+  // after first frame
+  WidgetsBinding.instance.addPostFrameCallback((Duration timeStamp) async {
+
+    // init tutorial
+    final OnboardingState? onboarding = Onboarding.of(context);
+    if (onboarding != null && widget.includeTutorial && 
+      GetIt.I<UserData>().showTutorialKanjiTable) {
+      onboarding.showWithSteps(
+        GetIt.I<Tutorials>().kanjiTableScreenTutorial.indexes![0],
+        GetIt.I<Tutorials>().kanjiTableScreenTutorial.indexes!
+      );
+    }
+  });
+}
+...
+```
+6. Add the new tutorial to `lib/dakanji_app.dart` in `onGenerateRoute` (`PageRouteBuilder` and `switch(settings.name)`)
