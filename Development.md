@@ -74,10 +74,10 @@ You can try them out directly in your browser.
 When adding a tutorial to `NewScreen` do the following
 
 1. create new file `lib/data/show_cases/NewScreen.dart` and add a class that extends `Tutorial` following the approach of the other tutorials in that folder
-  1. Add the tutorial texts to the google sheet like the other tutorials
+    1. Add the tutorial texts to the google sheet like the other tutorials
 2. `lib/data/tutorials.dart` integrate the new tutorial in `Tutorials`
 3. Add the tutorial to `lib/domain/user_data/user_data.dart` so that the progress gets tracked
-  1. Update the generated code with `flutter pub run build_runner build --delete-conflicting-outputs`
+    1. Update the generated code with `flutter pub run build_runner build --delete-conflicting-outputs`
 4. Add to the `NewScreen` widget a variable `includeTutorial`
 5. Add a `postFrameCallback` to the screen to trigger the tutorial
 ``` dart// after first frame
@@ -103,4 +103,5 @@ void initState() {
 }
 ...
 ```
-6. Add the new tutorial to `lib/dakanji_app.dart` in `onGenerateRoute` (`PageRouteBuilder` and `switch(settings.name)`)
+6. Add `Focus` widgets to all widgets that should be highlighted during the tutorial and set their `focusNode` to the matching one from `NewScreenTutorial`
+7. Add the new tutorial to `lib/dakanji_app.dart` in `onGenerateRoute` (`PageRouteBuilder` and `switch(settings.name)`)
