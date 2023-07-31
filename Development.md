@@ -93,10 +93,10 @@ void initState() {
     // init tutorial
     final OnboardingState? onboarding = Onboarding.of(context);
     if (onboarding != null && widget.includeTutorial && 
-      GetIt.I<UserData>().showTutorialKanjiTable) {
+      GetIt.I<UserData>().showTutorialnewScreen) {
       onboarding.showWithSteps(
-        GetIt.I<Tutorials>().kanjiTableScreenTutorial.indexes![0],
-        GetIt.I<Tutorials>().kanjiTableScreenTutorial.indexes!
+        GetIt.I<Tutorials>().newScreenTutorial.indexes![0],
+        GetIt.I<Tutorials>().newScreenTutorial.indexes!
       );
     }
   });
