@@ -24,7 +24,7 @@ Now some additional files are necessary:
 
 Note: the tf lite models are not included in the repo and are not available, all ml features are replaced with mock models.
 
-# Updating icons
+# Updating app icons
 
 **iOS / Android**
 
@@ -53,26 +53,18 @@ uses the default image from the assets
 
 `assets/images/dakanji/icon.png`
 
-# Deep Linking
+# Updating icons font
 
-**IMPORTANT: This is currently only available on Android and iOS**
+For generating the icon font [fluttericon.com](https://www.fluttericon.com) is being used.
+The configuration file can be found at: `assets/icons/svg_to_font/fluttericon.com/config.json`.
+Uploading this file to fluttericon.com will show the current icon set.
+New Icons can then be added via dropping `.svg`-files into the web ui.
+After adding new icons, download the new project and replace the old files in `assets/icons/svg_to_font/fluttericon.com/` and also replace `lib/data/da_kanji_icons_icons.dart` with the newly generated file.
+
+# Deep Linking
 
 Other applications can link to DaKanji via deep linking.
 The base link is defined as `dakanji://dakanji`.
-Adding a dictionary to the link will result in predictions opening in this dictionary.
-Example:
-
-> Setting the link to dakanji://dakanji/jisho will open DaKanji.
-All look ups made, will than use [jisho.org](http://jisho.org/).
-> 
-
-For web dictionaries which are currently not supported, you can use the `dakanji://dakanji/URL/YOUR_URL_HERE` link.
-Just replace `YOUR_URL_HERE` with the search url of your dictionary and put `%X%` as a placeholder for the character to search.
-Example:
-
-> If you want to link to [japandict.com](http://japandict.com/) with the search url: [https://www.japandict.com/%X%](https://www.japandict.com/%25X%25)
-Setting the link to dakanji://dakanji/URL/[https://www/japandict.com/%X%](https://www/japandict.com/%25X%25) is all one needs to do.
-> 
 
 A table with all supported deep links can be found [here](https://htmlpreview.github.io/?https://github.com/CaptainDario/DaKanji-Mobile/blob/main/docs/deeplink_examples.html).
 You can try them out directly in your browser.
