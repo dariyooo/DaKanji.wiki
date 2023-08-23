@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/CaptainDario/DaKanji/main/assets/images/icons/banner.png" alt="DaKanji" width="20%"/>
+<img src="https://raw.githubusercontent.com/CaptainDario/DaKanji/main/assets/images/dakanji/banner.png" alt="DaKanji" width="20%"/>
 <br/>
 <a href="https://discord.gg/gdqaux3r4P">
   <img src="https://discordapp.com/api/guilds/852915748300783636/widget.png?style=banner2" width="12%">
