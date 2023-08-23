@@ -18,6 +18,12 @@ To build a MSIX (for publishing to the Microsoft Store) without rebuilding the `
 flutter pub run msix:create --build-windows=false --store
 ```
 
+To build a MSIX (for publishing on GitHub self-signed) without rebuilding the `.exe` (for this the certificate and the password are required)
+
+```bash
+flutter pub run msix:create --build-windows=false -c ./keys/dakanji_self_sign_msix.pfx -p THE_PASSWORD
+```
+
 Build can be found at: `DaKanji-Application\build\windows\runner\`
 
 ## Android
