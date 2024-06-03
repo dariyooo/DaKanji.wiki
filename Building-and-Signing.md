@@ -63,6 +63,36 @@ And the `DaKanjiRecognizer.jks` file should be placed in the `keys` folder
 
 # Linux
 
+## Arm 64
+
+1. Install Flutter
+
+``` bash
+# get flutter dependencies
+sudo apt-get update -y && sudo apt-get upgrade -y;
+sudo apt-get install -y curl git unzip xz-utils zip libglu1-mesa
+sudo apt-get install clang cmake git ninja-build pkg-config libgtk-3-dev liblzma-dev libstdc++-12-dev
+
+# get flutter (no binaries provided, download from source)
+git clone https://github.com/flutter/flutter
+
+# get dakanji dependencies
+sudo apt install libmpv-dev mpv
+```
+
+2. Add flutter to your path
+
+3. Install rust
+
+```
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+
+4. 
+
+
+## Snap
+
 A snapcraft.yaml is provided in
 
 ```
