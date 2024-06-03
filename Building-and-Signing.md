@@ -88,7 +88,18 @@ sudo apt install libmpv-dev mpv
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
 
-4. 
+### Arm64 problems
+
+#### GL problems
+
+```
+gdk_gl_context_make_current: assertion 'GDK_IS_GL_CONTEXT (context)' failed
+```
+
+I encountered this problem in an ARM64 VM.
+It could be fixed by defaulting to software rendering, like this:
+
+`export LIBGL_ALWAYS_SOFTWARE=1`
 
 
 ## Snap
