@@ -126,3 +126,11 @@ Un-/Install snap for testing
 sudo snap install dakanji_xxx.snap --devmode
 sudo snap remove dakanji
 ```
+
+## Flatpak
+
+``` bash
+flatpak-builder build-dir  com.DaAppLab.DaKanji.yml
+          flatpak-builder --repo=repo --force-clean build-dir com.DaAppLab.DaKanji.yml
+          flatpak build-bundle repo com.DaAppLab.DaKanji.flatpak com.DaAppLab.DaKanji
+```
