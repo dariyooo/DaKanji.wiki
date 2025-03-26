@@ -129,6 +129,15 @@ sudo snap remove dakanji
 
 ## Flatpak
 
+Either run the build script
+
+``` bash
+cd flatpak
+python3 build_flatpak.py
+```
+
+or the individual commands
+
 ``` bash
 flatpak-builder build-dir  com.DaAppLab.DaKanji.yml
 flatpak-builder --repo=repo --force-clean build-dir com.DaAppLab.DaKanji.yml
